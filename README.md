@@ -1,2 +1,2 @@
 # EcoSpeller - The Trash Quest
-An interactive 2D educational action game combining environmental awareness and spelling challenges. Choose an Eco Ranger, collect garbage, answer missing-letter questions, sort waste, use special powers, and beat the high score! players aim to earn points and beat the saved high score.
+EcoSpeller: The Trash Quest is a 2D Java side-scrolling game that makes learning fun. Choose an Eco Ranger with a special power, run through a polluted forest, collect garbage, dodge monsters, and answer missing-letter spelling challenges. Then sort what you collected into the correct waste bins. Beat your high score and clean the forest.
